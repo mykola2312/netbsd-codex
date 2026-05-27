@@ -1,0 +1,5 @@
+@comment $NetBSD$
+bin/codex
+share/bash-completion/completions/codex
+share/fish/vendor_completions.d/codex.fish
+share/zsh/site-functions/_codex
